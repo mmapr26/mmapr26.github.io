@@ -1,1 +1,1 @@
-{"version": "2.0.1", "notes": "临时诊断：核对 Actions 里 GH_PAGES_TOKEN 指纹（用完即删）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.1.ipa"}
+{"version": "2.0.1", "notes": "修复：content.yml 推回仓库前摘掉 checkout 写进来的 extraheader（GITHUB_TOKEN 鉴权头会盖掉 URL 里的 PAT，导致推 main 报 403；同时删临时诊断 workflow）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.1.ipa"}
