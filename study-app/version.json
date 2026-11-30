@@ -1,1 +1,1 @@
-{"version": "2.0.1", "notes": "数据同步 v18.8：人物 7 大类 34 子类 + 17 流派组 + 重要度（content.json 待自动 revision+1）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.1.ipa"}
+{"version": "2.0.1", "notes": "修复：build.yml 不再发布 content.json（只由 content.yml 发布；否则数据 push 时 build.yml 会先把未 bump 的 content.json 推出去，revision 永远涨不上去）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.1.ipa"}
