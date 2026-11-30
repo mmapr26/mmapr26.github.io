@@ -1,1 +1,1 @@
-{"version": "2.0", "notes": "修复：.gitignore 的 build/ 规则误排除了 tools/sources/tiyu/build/ 的 4 个源文件", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.ipa"}
+{"version": "2.0.1", "notes": "v2.0.1: 人物分类视图加分类目录（iPhone 顶部可折叠；iPad 左栏人物条目之下，横竖屏通用）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.1.ipa"}
