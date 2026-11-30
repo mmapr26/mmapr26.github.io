@@ -1,1 +1,1 @@
-{"version": "1.0", "notes": "v2.0: 全原生 SwiftUI 版：教基628+体育1830+人物198，content.json 内容更新", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v1.0.ipa"}
+{"version": "2.0", "notes": "v2.0: 修正版本号 1.0→2.0（pbxproj 上次漏提交，包内版本仍是 1.0）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.ipa"}
