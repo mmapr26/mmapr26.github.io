@@ -1,1 +1,1 @@
-{"version": "2.0.1", "notes": "修复：build.yml 不再发布 content.json（只由 content.yml 发布；否则数据 push 时 build.yml 会先把未 bump 的 content.json 推出去，revision 永远涨不上去）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.1.ipa"}
+{"version": "2.0.1", "notes": "临时诊断：核对 Actions 里 GH_PAGES_TOKEN 指纹（用完即删）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.1.ipa"}
