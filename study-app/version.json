@@ -1,1 +1,1 @@
-{"version": "2.0", "notes": "v2.0: 修正版本号 1.0→2.0（pbxproj 上次漏提交，包内版本仍是 1.0）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.ipa"}
+{"version": "2.0", "notes": "内容自动同步：源数据快照进仓 + content.yml（只在内容真变时 revision+1 并发布）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.ipa"}
