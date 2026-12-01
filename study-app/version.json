@@ -1,1 +1,1 @@
-{"version": "2.2.0", "notes": "修复编译：navigationDestination(item:) 需 iOS 17，改 iOS 16 可用的 isPresented 版（搜索/导图编程式导航）；BeisongCard 不用再 Hashable", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.2.0.ipa"}
+{"version": "2.2.0", "notes": "v2.2.0：详情页改浏览器卡片（收起总括+口诀/展开分节+易错点）+ 同章内翻页（上一张/下一张/左右滑，120Hz）+ 体育目录加三维肌肉图/人体图谱；自测按浏览器重做，筛选/导图/返回/搜索一并修好", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.2.0.ipa"}
