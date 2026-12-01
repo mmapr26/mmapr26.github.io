@@ -1,1 +1,1 @@
-{"version": "2.1.0", "notes": "修复：build.yml 包内核对人物数 198→200（v19.0 西蒙拆 3 条）；README 人物总数同步", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.1.0.ipa"}
+{"version": "2.2.0", "notes": "修复编译：navigationDestination(item:) 需 iOS 17，改 iOS 16 可用的 isPresented 版（搜索/导图编程式导航）；BeisongCard 不用再 Hashable", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.2.0.ipa"}
