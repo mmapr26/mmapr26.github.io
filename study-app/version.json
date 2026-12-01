@@ -1,1 +1,1 @@
-{"version": "2.0.2", "notes": "修复：补回 Figure 结构体漏掉的右大括号（v2.0.2 构建失败原因）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.0.2.ipa"}
+{"version": "2.1.0", "notes": "v2.1.0: 改名 Study + 新图标；手机端黑边修复；肖像缓存+后台解码；字号体系；iPad 卡片网格；显示与布局设置（内容仍 revision 2，v20.0 待同步，不发正式版）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.1.0.ipa"}
