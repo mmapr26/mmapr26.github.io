@@ -1,1 +1,1 @@
-{"version": "2.1.0", "notes": "v2.1.0: 改名 Study + 新图标；手机端黑边修复；肖像缓存+后台解码；字号体系；iPad 卡片网格；显示与布局设置（内容仍 revision 2，v20.0 待同步，不发正式版）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.1.0.ipa"}
+{"version": "2.1.0", "notes": "内容同步 v19.0–v20.0：教基 v20 正文 + 492 条分点版 + 人物总表 v19.1（200 位，西蒙拆 3 条）；生成器改读新数据源", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.1.0.ipa"}
