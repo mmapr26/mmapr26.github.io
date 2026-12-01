@@ -1,1 +1,1 @@
-{"version": "2.2.2", "notes": "StudyApp v2.2.2：章内分组 + 详情页取消收起 + 字迹加深 + 翻页阈值 100/220pt", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.2.2.ipa"}
+{"version": "2.3.0", "notes": "v2.3.0 修复编译：删 PKRulerTool（PencilKit 无此 API）+ 编辑字段函数标 @MainActor", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.3.0.ipa"}
