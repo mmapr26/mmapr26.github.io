@@ -1,1 +1,1 @@
-{"version": "2.3.0", "notes": "v2.3.0 修复编译：删 PKRulerTool（PencilKit 无此 API）+ 编辑字段函数标 @MainActor", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.3.0.ipa"}
+{"version": "2.3.1", "notes": "v2.3.1：修 iPad 标注落笔不出墨", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.3.1.ipa"}
