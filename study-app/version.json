@@ -1,1 +1,1 @@
-{"version": "2.4.7", "notes": "内容：补拆 zg-119 立定跳远 4 要点与 t2 吸氧量 7 要点（一行多要点），revision 6", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.7.ipa"}
+{"version": "2.4.7", "notes": "修 CI 测试 ⑩：Form 内按钮在 sheet 下点按不触发动作，登录框改为未登录时直接显示，测试直接查密码框", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.7.ipa"}
