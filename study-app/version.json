@@ -1,1 +1,1 @@
-{"version": "1.0", "notes": "修笔画数钩子：落笔变化后防抖 0.8s 刷新 strokeCount（canvasViewDidEndUsingTool 在合成拖动下未必触发，收笔后靠防抖兜底；落笔中途笔点不断重置不会触发，不破 v2.3.1 铁律）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v1.0.ipa"}
+{"version": "2.4.3", "notes": "修发布版本号误取 1.0：改问主 scheme 的构建设置取 MARKETING_VERSION；拆掉临时诊断红框与 DBG 文本（画布 geo.size 兜底与防抖刷新保留）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.3.ipa"}
