@@ -1,1 +1,1 @@
-{"version": "2.4.5", "notes": "修 v2.4.5 拖动测试：去掉不可靠的“在屏内”坐标断言", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.5.ipa"}
+{"version": "2.4.6", "notes": "v2.4.6：撤掉模拟器里跑不通的文本框重开测试", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.6.ipa"}
