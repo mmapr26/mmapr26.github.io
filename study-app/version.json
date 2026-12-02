@@ -1,1 +1,1 @@
-{"version": "2.4.7", "notes": "修 CI 测试 ⑩：Form 内按钮在 sheet 下点按不触发动作，登录框改为未登录时直接显示，测试直接查密码框", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.7.ipa"}
+{"version": "2.4.8", "notes": "v2.4.8：登录+添加卡片+卡片拖动，云端同步 Route 2（教基/体育双页，Firestore 直读直写）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.8.ipa"}
