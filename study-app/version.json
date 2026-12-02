@@ -1,1 +1,1 @@
-{"version": "2.4.2", "notes": "StudyApp v2.4.2：画质方案 A——详情页正文换宋体", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.2.ipa"}
+{"version": "1.0", "notes": "修笔画数钩子：落笔变化后防抖 0.8s 刷新 strokeCount（canvasViewDidEndUsingTool 在合成拖动下未必触发，收笔后靠防抖兜底；落笔中途笔点不断重置不会触发，不破 v2.3.1 铁律）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v1.0.ipa"}
