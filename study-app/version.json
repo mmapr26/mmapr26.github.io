@@ -1,1 +1,1 @@
-{"version": "2.4.7", "notes": "修 v2.4.7 编译：onScrollGeometryChange 要 iOS 18.0+（不是 17），守卫改成 18.0", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.7.ipa"}
+{"version": "2.4.7", "notes": "内容：全部 2458 张卡要点重排（教基 628 + 体育 1830），要点逐条成行、统一 ①②③④ 编号，revision 5", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.7.ipa"}
