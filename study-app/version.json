@@ -1,1 +1,1 @@
-{"version": "2.4.9", "notes": "撤测试 ⑪（合成拖拽在模拟器发起不稳，同代码上轮通过、连挂 3 次属合成手势问题），留说明、拖拽门禁留真机验", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.9.ipa"}
+{"version": "2.5.0", "notes": "补上 Coordinator 手指滚卡实现（上一提交锚点写错、脚本中断，只落了主体改造，这次补齐 installFingerScroll/手势处理/penActive 门闩）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.5.0.ipa"}
