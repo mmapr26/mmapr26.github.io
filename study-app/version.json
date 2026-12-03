@@ -1,1 +1,1 @@
-{"version": "2.5.0", "notes": "补上 Coordinator 手指滚卡实现（上一提交锚点写错、脚本中断，只落了主体改造，这次补齐 installFingerScroll/手势处理/penActive 门闩）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.5.0.ipa"}
+{"version": "2.5.2", "notes": "修测试⑮回滑坐标：起点 0.15 落在横屏左边栏里到不了画布，改为详情区内 0.45→0.85", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.5.2.ipa"}
