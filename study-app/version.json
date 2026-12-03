@@ -1,1 +1,1 @@
-{"version": "2.4.8", "notes": "v2.4.8：登录+添加卡片+卡片拖动，云端同步 Route 2（教基/体育双页，Firestore 直读直写）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.8.ipa"}
+{"version": "2.4.9", "notes": "撤测试 ⑪（合成拖拽在模拟器发起不稳，同代码上轮通过、连挂 3 次属合成手势问题），留说明、拖拽门禁留真机验", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.4.9.ipa"}
