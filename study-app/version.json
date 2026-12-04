@@ -1,1 +1,1 @@
-{"version": "2.7.0", "notes": "v2.7.0：目录编辑——教基章节/板块/小节与体育学科/子章节增删改名，写云端需登录", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.7.0.ipa"}
+{"version": "2.7.1", "notes": "自测加固：改名弹窗输入框断言改等待出现（慢速CI下无障碍树竞态，连挂两轮；断言意图不变）", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.7.1.ipa"}
