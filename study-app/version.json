@@ -1,1 +1,1 @@
-{"version": "2.8.4", "notes": "v2.8.4 第四轮（仅测试）：横滑切题测试改元素级 swipeLeft/swipeRight（QuizJump 已验证手法）；坐标拖幅卡分页阈值会弹回", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.8.4.ipa"}
+{"version": "2.8.5", "notes": "v2.8.5 修 CI 第一轮（仅测试）：提交模式旧测试适配自动切题——答完自动切到第2题，提交后点上一题回第1题再验回答正确", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.8.5.ipa"}
