@@ -1,1 +1,1 @@
-{"version": "2.8.5", "notes": "v2.8.5 修 CI 第一轮（仅测试）：提交模式旧测试适配自动切题——答完自动切到第2题，提交后点上一题回第1题再验回答正确", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.8.5.ipa"}
+{"version": "2.9.0", "notes": "v2.9.0：图谱与肌肉图全量打包进 App 本体（Web3D 约100MB：图谱v11页+/models全部数据、肌肉页本地副本+three.js+GLB+数据），WKURLSchemeHandler 自定义 study3d scheme 按路径映射包内资源，全离线可用；线上站点文件未动；新增肌肉图 UI 测试；build 35", "ipa_url": "https://mmapr26.github.io/study-app/StudyApp-v2.9.0.ipa"}
