@@ -1,1 +1,1 @@
-{"version": "2.11.0", "notes": "v2.11.0 「3D 解剖与训练」动画库二期扩充：25 → 64 个动作动画（管线自产 16 + CC0 重定向 3 + 程序化合成 20），新增引体向上/硬拉/卧推/划船/肩推/立定跳远/前滚翻等考试与基础力量动作；exerciseMap 对应 64 条（exact 42/approx 17/none 5）；CI 包检动画数 25 → 64；版本 2.11.0/build 37", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.11.0/StudyApp-v2.11.0.ipa"}
+{"version": "2.13.0", "notes": "fix(anatomy): 重试按钮改 label 视图+plain 样式构造、失败视图容器去掉标识", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.13.0/StudyApp-v2.13.0.ipa"}
