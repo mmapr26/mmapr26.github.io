@@ -1,1 +1,1 @@
-{"version": "2.13.0", "notes": "fix(anatomy): 重试按钮改 label 视图+plain 样式构造、失败视图容器去掉标识", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.13.0/StudyApp-v2.13.0.ipa"}
+{"version": "2.13.0", "notes": "test: 删除 TEMP-DIAG 诊断块，失败态用例恢复原始断言（根因已修于 800673a）", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.13.0/StudyApp-v2.13.0.ipa"}
