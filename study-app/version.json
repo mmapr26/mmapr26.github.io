@@ -1,1 +1,1 @@
-{"version": "2.13.1", "notes": "content: 按 portraits.json 新 ASCII 值重新生成 content.json（build_content.py 官方管线，SSOT 确定性校验通过）", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.13.1/StudyApp-v2.13.1.ipa"}
+{"version": "2.13.2", "notes": "fix(v2.13.2): 播放器关闭按钮按实名「关闭播放器」查", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.13.2/StudyApp-v2.13.2.ipa"}
