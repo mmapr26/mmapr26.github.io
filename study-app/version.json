@@ -1,1 +1,1 @@
-{"version": "2.13.4", "notes": "test(v2.13.4): 第6栏不查 isHittable（带外激活点无效会记 failure）", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.13.4/StudyApp-v2.13.4.ipa"}
+{"version": "2.13.5", "notes": "test(v2.13.5): 思维导图入口点按改行中心坐标+滚一格重试（集成目录变长后行停下缘点不中，断言不变）", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.13.5/StudyApp-v2.13.5.ipa"}
