@@ -1,1 +1,1 @@
-{"ipa_url":"https://mmapr26.github.io/lutix/LUTix-v12.ipa","notes":"新增「我的」页检查更新；其余与 v11 相同。","version":"1.1"}
+{"version":"1.2","notes":"v13：实时上传（拍完自动传到指定相册）、保存到指定相册、传图更快、支持 RAW 与视频下载、断线自动重连、透明玻璃按钮。下载后在 AltStore 点「+」导入覆盖安装。","ipa_url":"https://github.com/mmapr26/LUTix/releases/download/v1.2/LUTix-v13.ipa"}
