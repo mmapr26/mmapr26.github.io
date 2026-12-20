@@ -1,1 +1,1 @@
-{"version": "2.13.7", "notes": "fix(v2.13.7): chips 横向间距 8→7", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.13.7/StudyApp-v2.13.7.ipa"}
+{"version": "2.13.7", "notes": "目录筛选标签紧凑左对齐；界面字号全 App 统一；题库内置本地、离线可刷，同步改为可选更新。", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.13.7/StudyApp-v2.13.7.ipa"}
