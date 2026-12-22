@@ -1,1 +1,5 @@
-{"version":"1.2","notes":"v13：实时上传（拍完自动传到指定相册）、保存到指定相册、传图更快、支持 RAW 与视频下载、断线自动重连、透明玻璃按钮。下载后在 AltStore 点「+」导入覆盖安装。","ipa_url":"https://github.com/mmapr26/LUTix/releases/download/v1.2/LUTix-v13.ipa"}
+{
+  "version": "1.3",
+  "ipa_url": "https://github.com/mmapr26/LUTix/releases/download/v1.3/LUTix-v1.3.ipa",
+  "notes": "v14：去掉调色与手机拍摄取景，专注照片上传——实时上传、快速传图、保存到指定相册、RAW与视频下载、断线自动重连、透明玻璃按钮。AltStore 点 + 导入覆盖安装。"
+}
