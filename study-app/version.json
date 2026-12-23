@@ -1,1 +1,1 @@
-{"version": "2.13.7", "notes": "目录筛选标签紧凑左对齐；界面字号全 App 统一；题库内置本地、离线可刷，同步改为可选更新。", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.13.7/StudyApp-v2.13.7.ipa"}
+{"version": "2.13.8", "notes": "fix(v2.13.8): 主观题 home 标识只挂 List，防空状态标识被 Group 透传覆盖", "ipa_url": "https://github.com/mmapr26/StudyApp/releases/download/v2.13.8/StudyApp-v2.13.8.ipa"}
